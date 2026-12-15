@@ -1,0 +1,4 @@
+commit_hash,author,date,message,files_changed,release_tag
+k12a34,John,2026-12-13,Add user dashboard,3,v6.0.0
+k56b78,David,2026-12-14,Merge branch feature-login,2,v6.0.0
+k90c12,Alex,2026-12-14,Fix dashboard layout,1,v6.0.0
