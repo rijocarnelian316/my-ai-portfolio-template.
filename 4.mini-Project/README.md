@@ -4,6 +4,8 @@ An AI-powered application that transforms Git commit history into clear, structu
 
 Built using Python, Streamlit, Pandas and the Groq API.
 
+**App URL** : https://my-ai-portfolio-template-udyctp54krb9ky6pj53zba.streamlit.app/
+
 ## 1. Problem Statement
 
 Software projects generate numerous Git commits during development. Manually reviewing these commits and preparing release notes can be time-consuming.
